@@ -1,2 +1,0 @@
-</div><iframe height='265' scrolling='no' title='Hello World in React' src='//codepen.io/gaearon/embed/rrpgNB/?height=265&theme-id=dark&default-tab=js,result&embed-version=2' frameborder='no' allowtransparency='true' allowfullscreen='true' style='width: 100%;'>See the Pen <a href='https://codepen.io/gaearon/pen/rrpgNB/'>Hello World in React</a> by Dan Abramov (<a href='https://codepen.io/gaearon'>@gaearon</a>) on <a href='https://codepen.io'>CodePen</a>.
-</iframe></div>
